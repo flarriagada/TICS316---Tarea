@@ -122,3 +122,8 @@ Ambas terminales deben permanecer en ejecución. Se accede a la URL pública des
 ## 7. Conclusión
 
 La demostración permite comprobar el flujo completo de una compra simulada: presentación del producto, solicitud de pago, redirección a un servicio externo, procesamiento en Sandbox y retorno a la aplicación con el resultado aprobado. La separación entre frontend y backend permite que la interfaz gestione la experiencia de usuario mientras las operaciones que requieren credenciales privadas se realizan desde el servidor.
+
+## Link Video demostración
+https://drive.google.com/file/d/1GsvK77HJuB_JpJrdQlopkUUALguxIf2K/view?usp=sharing
+
+Nota: mi micrófono del computador esta malo, por eso incluí la explicación técnica acá
